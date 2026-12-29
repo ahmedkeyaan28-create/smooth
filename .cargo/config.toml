@@ -2,3 +2,4 @@
 # A RUSTFLAGS variable replaces these flags, so it has to name them too.
 [target.'cfg(all(windows, target_env = "msvc"))']
 rustflags = ["-Ctarget-feature=+crt-static"]
+#this shoulld be it like genuinely 
